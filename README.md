@@ -4,17 +4,17 @@ An end-to-end credit risk pipeline for the [Home Credit Default Risk](https://ww
 
 ---
 
-## Dashboard Overview
+## Application Overview
 
 ![Overview](assets/overview.png)
 
 ## Data Exploration
 
-![Forecast](assets/Data Exploration.png)
+![Data Exploration](assets/Data_Exploration.png)
 
 ## Model Performance
 
-![Importance](assets/Model Performance.png)
+![Model Performance](assets/Model_Performance.png)
 
 ---
 
@@ -22,7 +22,7 @@ An end-to-end credit risk pipeline for the [Home Credit Default Risk](https://ww
 
 ```
 Home Credit Default Risk project/
-├── Data/                          #
+├── Data/                          # https://huggingface.co/Mariam1095/home-credit-default-risk/tree/main/Data
 │   ├── application_train.csv
 │   ├── application_test.csv
 │   ├── bureau.csv
