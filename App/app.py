@@ -30,6 +30,8 @@ os.makedirs(
 
 REPO_ID = "Mariam1095/home-credit-default-risk"
 
+HF_TOKEN = st.secrets.get("HF_TOKEN", None)
+
 MODEL_FILES = [
 
     "best_ensemble_weights.pkl",
@@ -75,7 +77,8 @@ for file_name in MODEL_FILES:
                 repo_id=REPO_ID,
                 filename=f"artifacts/{file_name}",
                 repo_type="model",
-                local_dir="."
+                local_dir=".",
+                token=HF_TOKEN
             )
 
 @st.cache_data(show_spinner="Loading datasets...")
